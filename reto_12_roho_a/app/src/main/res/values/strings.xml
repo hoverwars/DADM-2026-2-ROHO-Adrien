@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Acceso con Google</string>
+
+    <string name="login_subtitle">Autenticación delegada a Google</string>
+    <string name="login_privacy">Tus credenciales se escriben únicamente en las pantallas de Google. Esta aplicación nunca ve ni guarda tu contraseña.</string>
+    <string name="button_sign_in">Continuar con Google</string>
+    <string name="button_quit">Salir</string>
+    <string name="status_signing_in">Esperando a Google…</string>
+
+    <string name="success_title">Autenticación exitosa</string>
+    <string name="success_welcome">Bienvenido, %1$s</string>
+    <string name="field_email">Correo</string>
+    <string name="field_user_id">Identificador de Google</string>
+    <string name="field_issuer">Emisor del token</string>
+    <string name="field_expires">Token válido hasta</string>
+    <string name="button_sign_out">Cerrar sesión</string>
+
+    <string name="failure_title">Autenticación fallida</string>
+    <string name="failure_cancelled">Se canceló el inicio de sesión.</string>
+    <string name="failure_no_account">No hay ninguna cuenta de Google disponible. Añade una en los ajustes del teléfono e inténtalo de nuevo.</string>
+    <string name="failure_unavailable">Este dispositivo no puede usar el inicio de sesión de Google (revisa los servicios de Google Play).</string>
+    <string name="failure_provider">Google no pudo autenticarte. Revisa la conexión a Internet y la configuración de la aplicación.</string>
+    <string name="failure_invalid_token">La respuesta de Google no es válida.</string>
+    <string name="failure_not_configured">Falta el identificador de cliente OAuth: define googleWebClientId en gradle.properties.</string>
+    <string name="failure_detail">Detalle técnico: %1$s</string>
+    <string name="button_retry">Intentar de nuevo</string>
+    <string name="button_back">Volver</string>
+</resources>

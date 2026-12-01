@@ -1,0 +1,4 @@
+<resources>
+    <!-- Base theme: the UI is drawn by Compose (MaterialTheme), this only removes the native ActionBar -->
+    <style name="Theme.RETO_12" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>
